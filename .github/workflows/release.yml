@@ -1,6 +1,9 @@
 name: Publish SDK
 on:
   workflow_dispatch:
+concurrency:
+  group: npm-release
+  cancel-in-progress: false
 permissions:
   contents: read
   id-token: write
@@ -8,14 +11,19 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     environment: npm-release
+    env:
+      # Let npm use OIDC without setup-node's placeholder auth token.
+      NPM_CONFIG_REGISTRY: https://registry.npmjs.org/
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          registry-url: https://registry.npmjs.org
           cache: npm
       - run: npm install -g npm@latest
       - run: npm ci
       - run: npm run gate
       - run: node scripts/publish.mjs
+        env:
+          # The script checks the registry before each retry.
+          NPM_CONFIG_FETCH_RETRIES: '0'

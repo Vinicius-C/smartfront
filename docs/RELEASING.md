@@ -23,6 +23,12 @@ Check ownership of the `@smartfront` scope and `smartfront` CLI name. Verify tha
 
 The root README appears on GitHub. Each npm page uses its package's own README and metadata. Include those edits in a patch changeset so they reach npm with the next [package release](https://docs.npmjs.com/about-package-readme-files/).
 
-Configure [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/) for each package using the GitHub repository, `release.yml` workflow and `npm-release` environment. Set required reviewers for that environment.
+Configure [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/) for each package using the GitHub repository, `release.yml` workflow and `npm-release` environment. Allow the `npm publish` action for each trusted publisher. Set required reviewers for that environment.
 
 Run the [Publish SDK workflow](../.github/workflows/release.yml) manually on the reviewed revision. It reruns the gate and publishes in dependency order with provenance. Angular ships from `packages/angular/dist` and the other packages ship from their package roots.
+
+## Resume an interrupted release
+
+On npm `E429`, the script waits 1, 2 and 4 minutes before retrying the affected package. If the limit persists, wait for it to clear and rerun **Publish SDK** on the same revision. A successful provenance signature alone does not confirm that npm accepted the package.
+
+Before each attempt, the script checks the exact package version on npm. It skips an existing version only when its integrity matches the tarball from the quality gate. If the contents differ, inspect the published package and the build before preparing a new version. Other lookup or publish errors stop the release immediately.
