@@ -1,6 +1,6 @@
 {
   "name": "smartfront",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Set up AI chat in React, Vue or Angular with a starter panel, typed operations and a guide to connecting @smartfront/server.",
   "keywords": [
     "smartfront",

@@ -12,8 +12,8 @@
     "@angular/common": "~20.3.33",
     "@angular/compiler": "~20.3.33",
     "@angular/platform-browser": "~20.3.33",
-    "@smartfront/core": "0.2.2",
-    "@smartfront/angular": "0.2.2",
+    "@smartfront/core": "0.2.3",
+    "@smartfront/angular": "0.2.3",
     "zone.js": "~0.15.0"
   }
 }

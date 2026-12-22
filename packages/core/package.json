@@ -1,6 +1,6 @@
 {
   "name": "@smartfront/core",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "TypeScript client for Smartfront. Define typed operations, validate live context and build custom chat interfaces that connect to your backend.",
   "keywords": [
     "smartfront",

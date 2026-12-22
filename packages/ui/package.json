@@ -1,6 +1,6 @@
 {
   "name": "@smartfront/ui",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Shared styles, design tokens, modal focus controls and diagnostic views for Smartfront chat interfaces.",
   "keywords": [
     "smartfront",

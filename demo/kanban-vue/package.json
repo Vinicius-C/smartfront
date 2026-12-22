@@ -10,7 +10,7 @@
   "dependencies": {
     "vue": "^3.5.0",
     "pinia": "^3.0.0",
-    "@smartfront/core": "0.2.2",
-    "@smartfront/vue": "0.2.2"
+    "@smartfront/core": "0.2.3",
+    "@smartfront/vue": "0.2.3"
   }
 }

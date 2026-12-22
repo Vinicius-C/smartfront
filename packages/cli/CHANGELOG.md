@@ -1,5 +1,12 @@
 # smartfront
 
+## 0.2.3
+
+### Patch Changes
+
+- Starting a public repo
+- 5794b81: Link each package to its GitHub source and document how to connect the browser to a Smartfront server. The CLI setup guide includes a reusable prompt for adding an operation to an existing feature.
+
 ## 0.2.2
 
 ### Patch Changes

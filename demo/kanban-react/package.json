@@ -11,8 +11,8 @@
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "@smartfront/core": "0.2.2",
-    "@smartfront/react": "0.2.2"
+    "@smartfront/core": "0.2.3",
+    "@smartfront/react": "0.2.3"
   },
   "devDependencies": {
     "@types/react": "^18.3.12",

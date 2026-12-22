@@ -1,6 +1,6 @@
 {
   "name": "@smartfront/angular",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Angular service, signals and standalone chat components for running typed app operations through a Smartfront backend.",
   "keywords": [
     "smartfront",
@@ -28,8 +28,8 @@
     "test": "vitest run --root ../.. tests/angular.test.ts"
   },
   "dependencies": {
-    "@smartfront/core": "0.2.2",
-    "@smartfront/ui": "0.2.2",
+    "@smartfront/core": "0.2.3",
+    "@smartfront/ui": "0.2.3",
     "tslib": "^2.8.1"
   },
   "peerDependencies": {

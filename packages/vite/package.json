@@ -1,6 +1,6 @@
 {
   "name": "@smartfront/vite",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Vite plugin that turns @operation comments into typed Smartfront operation metadata at build time.",
   "keywords": [
     "smartfront",
@@ -41,7 +41,7 @@
     "test": "vitest run --root ../.. tests/vite.test.ts"
   },
   "dependencies": {
-    "@smartfront/core": "0.2.2",
+    "@smartfront/core": "0.2.3",
     "magic-string": "^0.30.0",
     "typescript": "~5.8.3"
   },

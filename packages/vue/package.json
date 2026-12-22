@@ -1,6 +1,6 @@
 {
   "name": "@smartfront/vue",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Vue 3 plugin, composables and a chat panel for running typed app operations through a Smartfront backend.",
   "keywords": [
     "smartfront",
@@ -41,8 +41,8 @@
     "test": "vitest run --root ../.. tests/vue.test.ts"
   },
   "dependencies": {
-    "@smartfront/core": "0.2.2",
-    "@smartfront/ui": "0.2.2"
+    "@smartfront/core": "0.2.3",
+    "@smartfront/ui": "0.2.3"
   },
   "peerDependencies": {
     "vue": "^3.5.0"

@@ -16,7 +16,10 @@ for (const name of names) {
   const directory = resolve(root, `packages/${name}${name === 'angular' ? '/dist' : ''}`);
   const manifest = JSON.parse(readFileSync(resolve(directory, 'package.json'), 'utf8'));
   if (manifest.private) throw new Error(`${manifest.name} is private`);
-  const packed = JSON.parse(execute(['pack', directory, '--json', '--pack-destination', artifacts]))[0];
+  const output = JSON.parse(execute(['pack', directory, '--json', '--pack-destination', artifacts]));
+  // npm 12 returns an object keyed by package name; older npm releases return an array.
+  const packed = Array.isArray(output) ? output[0] : (output[manifest.name] ?? Object.values(output)[0]);
+  if (!packed?.files) throw new Error(`Unexpected npm pack --json output for ${manifest.name}`);
   for (const file of packed.files) {
     if (/(?:^|\/)\.env(?:\.|$)|node_modules|(?:^|\/)src\//.test(file.path)) throw new Error(`Unexpected published file: ${file.path}`);
   }

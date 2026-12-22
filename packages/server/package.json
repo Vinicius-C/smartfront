@@ -1,6 +1,6 @@
 {
   "name": "@smartfront/server",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Node.js, Express and Fetch handlers for Smartfront chat. Route model requests, validate operation arguments and apply session and quota policies.",
   "keywords": [
     "smartfront",
@@ -43,7 +43,7 @@
     "test": "vitest run --root ../.. tests/server.test.ts"
   },
   "dependencies": {
-    "@smartfront/core": "0.2.2",
+    "@smartfront/core": "0.2.3",
     "zod": "^3.24.0"
   },
   "peerDependencies": {},
