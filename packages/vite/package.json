@@ -1,0 +1,54 @@
+{
+  "name": "@smartfront/vite",
+  "version": "0.2.2",
+  "description": "Vite plugin that turns @operation comments into typed Smartfront operation metadata at build time.",
+  "keywords": [
+    "smartfront",
+    "vite",
+    "vite-plugin",
+    "typescript",
+    "jsdoc",
+    "react",
+    "vue"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinicius-C/smartfront.git",
+    "directory": "packages/vite"
+  },
+  "homepage": "https://github.com/Vinicius-C/smartfront#readme",
+  "bugs": {
+    "url": "https://github.com/Vinicius-C/smartfront/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch --no-clean",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --root ../.. tests/vite.test.ts"
+  },
+  "dependencies": {
+    "@smartfront/core": "0.2.2",
+    "magic-string": "^0.30.0",
+    "typescript": "~5.8.3"
+  },
+  "peerDependencies": {
+    "vite": ">=6"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

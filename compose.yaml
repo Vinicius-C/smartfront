@@ -1,0 +1,8 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: demo/server/Dockerfile
+    ports: ["8787:8787"]
+    env_file: demo/server/.env
+    restart: unless-stopped

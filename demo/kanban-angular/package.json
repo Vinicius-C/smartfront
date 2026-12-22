@@ -1,0 +1,19 @@
+{
+  "name": "@smartfront/kanban-angular",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5175",
+    "build": "ngc -p tsconfig.json && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@angular/core": "~20.3.33",
+    "@angular/common": "~20.3.33",
+    "@angular/compiler": "~20.3.33",
+    "@angular/platform-browser": "~20.3.33",
+    "@smartfront/core": "0.2.2",
+    "@smartfront/angular": "0.2.2",
+    "zone.js": "~0.15.0"
+  }
+}

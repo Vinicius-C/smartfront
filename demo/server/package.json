@@ -1,0 +1,19 @@
+{
+  "name": "@smartfront/backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "start": "node --env-file-if-exists=.env dist/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "@smartfront/server": "0.2.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}

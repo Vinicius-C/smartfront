@@ -1,0 +1,55 @@
+{
+  "name": "@smartfront/core",
+  "version": "0.2.2",
+  "description": "TypeScript client for Smartfront. Define typed operations, validate live context and build custom chat interfaces that connect to your backend.",
+  "keywords": [
+    "smartfront",
+    "ai",
+    "llm",
+    "ai-assistant",
+    "conversational-ui",
+    "chat",
+    "headless",
+    "sdk",
+    "typescript",
+    "frontend",
+    "operations",
+    "schema-validation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinicius-C/smartfront.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/Vinicius-C/smartfront#readme",
+  "bugs": {
+    "url": "https://github.com/Vinicius-C/smartfront/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch --no-clean",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --root ../.. tests/core.test.ts tests/voice.test.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.0"
+  },
+  "peerDependencies": {},
+  "publishConfig": {
+    "access": "public"
+  }
+}

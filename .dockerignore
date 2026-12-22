@@ -1,0 +1,17 @@
+# The backend build needs workspace manifests and three TypeScript projects.
+**
+!package.json
+!package-lock.json
+!tsconfig.base.json
+!demo/*/package.json
+!packages/*/package.json
+!packages/core/*.ts
+!packages/core/tsconfig.json
+!packages/core/src/**/*.ts
+!packages/server/*.ts
+!packages/server/tsconfig.json
+!packages/server/src/**/*.ts
+!demo/server/*.ts
+!demo/server/tsconfig.json
+!demo/server/src/**/*.ts
+!demo/server/runtime/package*.json

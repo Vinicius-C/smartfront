@@ -1,0 +1,45 @@
+{
+  "name": "smartfront",
+  "version": "0.2.2",
+  "description": "Set up AI chat in React, Vue or Angular with a starter panel, typed operations and a guide to connecting @smartfront/server.",
+  "keywords": [
+    "smartfront",
+    "cli",
+    "react",
+    "vue",
+    "angular",
+    "typescript",
+    "chat",
+    "ai-assistant"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinicius-C/smartfront.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/Vinicius-C/smartfront#readme",
+  "bugs": {
+    "url": "https://github.com/Vinicius-C/smartfront/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "~5.8.3"
+  },
+  "bin": {
+    "smartfront": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --root ../.. tests/cli.test.ts"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

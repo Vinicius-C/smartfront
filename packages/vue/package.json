@@ -1,0 +1,53 @@
+{
+  "name": "@smartfront/vue",
+  "version": "0.2.2",
+  "description": "Vue 3 plugin, composables and a chat panel for running typed app operations through a Smartfront backend.",
+  "keywords": [
+    "smartfront",
+    "vue",
+    "vue3",
+    "pinia",
+    "typescript",
+    "chat",
+    "ai-assistant"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinicius-C/smartfront.git",
+    "directory": "packages/vue"
+  },
+  "homepage": "https://github.com/Vinicius-C/smartfront#readme",
+  "bugs": {
+    "url": "https://github.com/Vinicius-C/smartfront/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch --no-clean",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --root ../.. tests/vue.test.ts"
+  },
+  "dependencies": {
+    "@smartfront/core": "0.2.2",
+    "@smartfront/ui": "0.2.2"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

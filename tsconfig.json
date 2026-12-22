@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "experimentalDecorators": true, "noEmit": true,
+    "paths": {
+      "@smartfront/core": ["./packages/core/src/index.ts"],
+      "@smartfront/react": ["./packages/react/src/index.tsx"],
+      "@smartfront/vue": ["./packages/vue/src/index.ts"],
+      "@smartfront/server": ["./packages/server/src/index.ts"],
+      "@smartfront/vite": ["./packages/vite/src/index.ts"],
+      "@smartfront/ui": ["./packages/ui/src/index.ts"]
+    }
+  },
+  "include": ["tests", "vitest.config.ts"]
+}
