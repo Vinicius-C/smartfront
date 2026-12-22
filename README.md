@@ -2,6 +2,10 @@
 
 Let users control your React, Vue or Angular app through chat. When someone asks **“Move T-4 to done”**, Smartfront identifies the operation, checks the task ID and calls your existing move handler.
 
+> **Backend required.** Smartfront uses your backend as a proxy to the AI provider. Your backend keeps the API key private and validates proposed operations. You can [add the route](#2-add-the-backend-route) to your existing backend or use a serverless API route.
+>
+> `Frontend → Smartfront backend → AI provider`
+
 [Quick start](#quick-start) · [Try the demos](#try-the-kanban-demos) · [Copy a feature prompt](#prompt-for-a-coding-assistant) · [npm](https://www.npmjs.com/package/smartfront)
 
 ## How it works
